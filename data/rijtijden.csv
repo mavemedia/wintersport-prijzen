@@ -26,7 +26,7 @@ Ried (bij Kaltenbach),Hochzillertal-Hochfügen,Oostenrijk,565,937,3
 Strengen am Arlberg,Ski Arlberg,Oostenrijk,565,905,1
 Kaltenbach,Hochzillertal-Hochfügen,Oostenrijk,570,939,5
 Aschau im Zillertal,Hochzillertal-Hochfügen,Oostenrijk,571,943,6
-Zell am Ziller,Zillertal Arena,Oostenrijk,573,946,9
+Zell am Ziller,Zillertal Arena,Oostenrijk,573,946,8
 See,See,Oostenrijk,574,916,1
 Stumm (bij Kaltenbach),Hochzillertal-Hochfügen,Oostenrijk,576,943,5
 Fieberbrunn,Skicircus Saalbach / Hinterglemm / Leogang / Fieberbrunn,Oostenrijk,576,932,4
@@ -38,7 +38,7 @@ Mayrhofen,Mayrhofen Hippach,Oostenrijk,581,954,18
 Umhausen,Sölden (Ötztal),Oostenrijk,581,887,3
 Fiss,Serfaus / Fiss / Ladis,Oostenrijk,581,896,3
 Finkenberg (bij Mayrhofen),Mayrhofen Hippach,Oostenrijk,584,958,5
-Hippach (bij Mayrhofen),Mayrhofen Hippach,Oostenrijk,585,953,10
+Hippach (bij Mayrhofen),Mayrhofen Hippach,Oostenrijk,585,953,11
 Kappl (bij Ischgl),Kappl,Oostenrijk,585,924,13
 Eben im Pongau,Ski Amadé - Salzburger Sportwelt,Oostenrijk,585,989,1
 Gerlos,Zillertal Arena,Oostenrijk,587,962,6
@@ -58,7 +58,7 @@ La Chapelle d'Abondance (bij Châtel),Les Portes du Soleil,Frankrijk,594,936,4
 Hollersbach,KitzSki Kitzbühel / Kirchberg,Oostenrijk,596,956,8
 Untertauern,Obertauern,Oostenrijk,596,1004,1
 Tux-Lanersbach,Mayrhofen Hippach,Oostenrijk,597,968,3
-Sölden,Sölden (Ötztal),Oostenrijk,598,909,19
+Sölden,Sölden (Ötztal),Oostenrijk,598,909,18
 Sankt Leonhard,Rifflsee,Oostenrijk,598,893,2
 Königsleiten,Zillertal Arena,Oostenrijk,599,972,45
 Bramberg am Wildkogel,Wildkogel Ski Arena,Oostenrijk,599,961,13
@@ -116,8 +116,8 @@ Le Grand Bornand Chinaillon,Le Grand-Bornand,Frankrijk,651,1011,1
 Schönberg-Lachtal,Lachtal,Oostenrijk,659,1070,1
 Sankt Lorenzen ob Murau,Kreischberg,Oostenrijk,660,1077,4
 Turracher Höhe,Turracher Höhe,Oostenrijk,661,1078,1
-Flaine,Le Grand Massif,Frankrijk,661,1027,8
-Zermatt,Matterhorn Ski Paradise,Zwitserland,663,1034,1
+Flaine,Le Grand Massif,Frankrijk,661,1027,7
+Zermatt,Matterhorn Ski Paradise,Zwitserland,663,1034,2
 Ortisei,Dolomieten - Val Gardena,Italië,663,1065,2
 Santa Cristina,Dolomieten - Val Gardena,Italië,670,1071,1
 Mallnitz,Mallnitz / Mölltaler Gletscher,Oostenrijk,671,1104,1
@@ -137,10 +137,10 @@ La Toussuire,Les Sybelles,Frankrijk,703,1068,7
 Valmorel,Le Grand Domaine,Frankrijk,703,1064,1
 Alpe d'Huez,Alpe d'Huez - Le Grand Domaine,Frankrijk,704,1045,7
 Canazei,Dolomieten - Val di Fassa,Italië,704,1096,4
-Campitello (bij Canazei),Dolomieten - Val di Fassa,Italië,705,1098,3
+Campitello (bij Canazei),Dolomieten - Val di Fassa,Italië,705,1098,2
 Méribel Centre,Les Trois Vallées,Frankrijk,706,1071,1
 Méribel Village,Les Trois Vallées,Frankrijk,706,1070,1
-Saint Martin de Belleville,Les Trois Vallées,Frankrijk,707,1074,19
+Saint Martin de Belleville,Les Trois Vallées,Frankrijk,707,1074,18
 Valmeinier,Galibier-Thabor,Frankrijk,707,1079,2
 Villarenger (bij St. Martin de Belleville),Les Trois Vallées,Frankrijk,707,1072,1
 Champagny en Vanoise,Paradiski - La Plagne,Frankrijk,707,1072,12
@@ -165,7 +165,7 @@ Peisey,Paradiski - Les Arcs,Frankrijk,718,1083,6
 Méribel - Mottaret,Les Trois Vallées,Frankrijk,718,1077,1
 Bourg-Saint-Maurice,Paradiski - Les Arcs,Frankrijk,719,1082,1
 Le Villaret / Peisey-Vallandry,Paradiski - Les Arcs,Frankrijk,720,1084,4
-Les Coches,Paradiski - La Plagne,Frankrijk,722,1086,8
+Les Coches,Paradiski - La Plagne,Frankrijk,722,1086,7
 Plagne Centre,Paradiski - La Plagne,Frankrijk,723,1087,1
 Plan-Peisey,Paradiski - Les Arcs,Frankrijk,724,1088,2
 Vallandry,Paradiski - Les Arcs,Frankrijk,724,1088,23
