@@ -4,13 +4,13 @@ Open data van [Skizie](https://skizie.com): prijzen per week voor wintersport in
 wat er nog vrij is, welke skigebieden de meeste piste voor je geld geven en hoe lang je vanaf Nederland rijdt.
 De grafieken en uitleg staan op [skizie.com/wintersport-goedkoopst](https://skizie.com/wintersport-goedkoopst/).
 
-Bijgewerkt op 7-12-2026. De bestanden worden elke week vernieuwd.
+Bijgewerkt op 14-12-2026. De bestanden worden elke week vernieuwd.
 
 ## Bestanden
 
 | Bestand | Inhoud | Regels |
 |---|---|---|
-| [data/prijzen_per_week.csv](data/prijzen_per_week.csv) | Mediaanprijs per persoon voor een week inclusief skipas, per aankomstweek | 20 |
+| [data/prijzen_per_week.csv](data/prijzen_per_week.csv) | Mediaanprijs per persoon voor een week inclusief skipas, per aankomstweek | 69 |
 | [data/vakantietoeslag.csv](data/vakantietoeslag.csv) | Hoeveel procent duurder dezelfde accommodatie is in de kerst en de voorjaarsvakantie, totaal en per land | 13 |
 | [data/nog_vrij.csv](data/nog_vrij.csv) | Aantal accommodaties dat nog vrij is per vakantieweek, met de goedkoopste prijs | 4 |
 | [data/pisteranglijst.csv](data/pisteranglijst.csv) | Skigebieden met officiële pistekilometers, mediaanprijs en kilometers piste per 100 euro | 15 |
